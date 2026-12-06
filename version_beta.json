@@ -1,12 +1,12 @@
 {
- "build": 179,
- "version": "11.2",
- "date": "2026-12-02",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v11.2/iDecor_PRO.apk",
+ "build": 180,
+ "version": "11.3",
+ "date": "2026-12-06",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v11.3/iDecor_PRO.apk",
  "size": "11 MB",
  "notes": {
-  "ar": "• beta testing",
-  "fr": "• beta testing",
-  "en": "• beta testing"
+  "ar": "• اشتراك جديد: 6 أشهر بـ 4500 دج (وفّر 1500 دج)\n• بطاقتك الرقمية ورابط التفعيل صارا على موقعنا الجديد idecorpro.github.io\n• التحديث القادم يُثبَّت مباشرة بدون قائمة «فتح بواسطة»",
+  "fr": "• Nouvelle formule : 6 mois à 4 500 DA (−1 500 DA)\n• Votre carte digitale et le lien d'activation passent sur notre nouveau site idecorpro.github.io\n• Les prochaines mises à jour s'installent directement, sans la liste « Ouvrir avec »",
+  "en": "• New plan: 6 months for 4,500 DA (save 1,500 DA)\n• Your digital card and activation link now use our new site idecorpro.github.io\n• Next updates install directly, without the «Open with» list"
  }
 }
