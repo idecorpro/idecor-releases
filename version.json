@@ -1,12 +1,12 @@
 {
- "build": 179,
- "version": "11.2",
- "date": "2026-12-02",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v11.2/iDecor_PRO.apk",
- "size": "11 MB",
+ "build": 184,
+ "version": "11.7",
+ "date": "2026-12-07",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v11.7/iDecor_PRO.apk",
+ "size": "12 MB",
  "notes": {
-  "ar": "• تحديث التطبيق من داخله مباشرة\n• حماية أقوى للروابط\n• تحسينات وإصلاحات",
-  "fr": "• Mise à jour directe depuis l'application\n• Liens mieux sécurisés\n• Améliorations et corrections",
-  "en": "• Update directly inside the app\n• Safer links\n• Improvements and fixes"
+  "ar": "• الواجهة الرئيسية: 10 غرف بصور حقيقية، واللون يتغيّر على الحائط مع بقاء الظل والإضاءة\n• زر «جرّب» يفتح الصورة الحقيقية في الاستوديو مباشرة\n• المونتاج: اسحب النص أو الطبقة مباشرة؛ الفيديو يتحرك فقط بعد لمسه\n• المس شعارك ورقمك فوق الفيديو لتغيير شكله: 6 قوالب\n• «الترتيب»: المقدمة والمؤخرة والإخفاء، وطبقات: صورة/فيديو، تمويه، QR\n• «سكربتي» يظهر أمامك وأنت تسجّل صوتك",
+  "fr": "• Accueil : 10 vraies photos de pièces ; la couleur change sur le mur en gardant ombres et lumière\n• « Essayer » ouvre la vraie photo directement dans le studio\n• Montage : glissez directement un texte ou un calque ; la vidéo ne bouge qu'après l'avoir touchée\n• Touchez votre logo et numéro sur la vidéo pour changer son style : 6 modèles\n• « Ordre » : premier plan, arrière-plan, masquer ; calques image/vidéo, flou, QR\n• « Mon script » s'affiche pendant l'enregistrement de votre voix",
+  "en": "• Home screen: 10 real room photos; the colour changes on the wall and keeps its light and shadows\n• «Try» opens the real photo straight in the studio\n• Video editor: drag a text or a layer straight away; the video moves only after you tap it\n• Tap your logo & number on the video to change its design: 6 designs\n• «Order»: front, back, hide; layers: picture/video, blur, QR\n• «My script» shows while you record your voice"
  }
-} 
+}
