@@ -1,12 +1,12 @@
 {
- "build": 193,
- "version": "1.3.1",
- "date": "2026-12-08",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.3.1/iDecor_PRO.apk",
+ "build": 194,
+ "version": "1.3.2",
+ "date": "2026-12-09",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.3.2/iDecor_PRO.apk",
  "size": "12 MB",
  "notes": {
-  "ar": "• مشاهدة المونتاج بملء الشاشة\n• المونتاج: التشغيل/الإيقاف وإيقاف التسجيل فوريان\n• التمرير فوق كل الطبقات والخط الأبيض يتبع طرف العنصر\n• قص وتكبير الصورة داخل الطبقة\n• العناصر تبقى داخل الشاشة مع المنطقة الآمنة للريلز\n• سرعة السكربت فوق زر التسجيل، والخطوط مضمّنة",
-  "fr": "• Aperçu du montage en plein écran\n• Montage : lecture/pause et arrêt immédiats\n• Défilement sur tous les calques, la ligne suit le bord\n• Recadrer et zoomer l’image d’un calque\n• Éléments gardés dans l’écran, zone sûre Reels\n• Vitesse du script au-dessus de l’enregistrement, polices incluses",
-  "en": "• Full-screen preview of the edit\n• Video editor: instant play/pause and stop recording\n• Swipe over every layer; the line follows the stretched edge\n• Crop and zoom the picture inside a layer\n• Elements stay on screen with the Reel safe zone\n• Script speed above the record button; fonts included"
+  "ar": "• خطوط النص في المونتاج تتغير فعلاً\n• الملصق يظهر ويتحرك فور اختياره\n• التشغيل من مكان الخط الأبيض والموسيقى من أول ضغطة\n• فيديو الأستوديو يسجل صوتك\n• «آخر إضافات» لإعادة استعمال نصوص وملصقات آخر فيديو",
+  "fr": "• Les polices du texte changent vraiment\n• Le sticker apparaît et bouge dès le choix\n• Lecture depuis la ligne blanche, musique dès le début\n• La vidéo du studio enregistre votre voix\n• « Derniers ajouts » pour réutiliser textes et stickers",
+  "en": "• Text fonts in the editor really change\n• Stickers show and move as soon as picked\n• Play from the white line, music from the first tap\n• Studio videos record your voice\n• «Last additions» reuses the last video's texts and stickers"
  }
 }
