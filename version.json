@@ -1,12 +1,12 @@
 {
- "build": 190,
- "version": "1.1.1",
+ "build": 191,
+ "version": "1.2",
  "date": "2026-12-08",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.1.1/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.2/iDecor_PRO.apk",
  "size": "12 MB",
  "notes": {
-  "ar": "• «سبّورة جديدة» عادت في صفحة الملاحظات\n• السبّورة: أداة تحريك وتكبير بإصبعين\n• PDF الحاسبة: اختر الزبون فيظهر اسمه ورقمه\n• بطاقات النهاية الجديدة: تصميم أنظف وحركات دخول",
-  "fr": "• « Nouveau tableau » est de retour dans les notes\n• Tableau : outil Déplacer et zoom à deux doigts\n• PDF des calculs : nom et numéro du client\n• Nouvelles cartes de fin : design épuré et animations",
-  "en": "• «New board» is back on the notes page\n• Board: Move tool and two-finger zoom\n• Calculator PDF: client name and number\n• New end cards: cleaner design and entrance moves"
+  "ar": "• الموسيقى تُسمع أثناء المعاينة في المونتاج\n• ظهور واختفاء تدريجي للموسيقى قابلان للتعطيل\n• التحكم في سرعة السكربت\n• حافة الدهان للصور: فرشاة، رولو، إطار ذهبي، جبس",
+  "fr": "• La musique s'entend pendant l'aperçu du montage\n• Fondus de musique désactivables\n• Réglage de la vitesse du script\n• Bord peinture pour les photos : pinceau, rouleau, cadre doré, plâtre",
+  "en": "• Music plays during preview in the video editor\n• Music fades can be turned off\n• Script speed control\n• Paint edge for photos: brush, roller, gold frame, plaster"
  }
 }
