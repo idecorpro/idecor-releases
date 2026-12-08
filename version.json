@@ -1,12 +1,12 @@
 {
- "build": 191,
- "version": "1.2",
+ "build": 192,
+ "version": "1.3",
  "date": "2026-12-08",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.2/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.3/iDecor_PRO.apk",
  "size": "12 MB",
  "notes": {
-  "ar": "• الموسيقى تُسمع أثناء المعاينة في المونتاج\n• ظهور واختفاء تدريجي للموسيقى قابلان للتعطيل\n• التحكم في سرعة السكربت\n• حافة الدهان للصور: فرشاة، رولو، إطار ذهبي، جبس",
-  "fr": "• La musique s'entend pendant l'aperçu du montage\n• Fondus de musique désactivables\n• Réglage de la vitesse du script\n• Bord peinture pour les photos : pinceau, rouleau, cadre doré, plâtre",
-  "en": "• Music plays during preview in the video editor\n• Music fades can be turned off\n• Script speed control\n• Paint edge for photos: brush, roller, gold frame, plaster"
+  "ar": "• ملصقات متحركة في المونتاج للدهانين والجبس\n• شعارك كملصق بأشكال وحركات كثيرة\n• تحريك وتكبير وتدوير الملصقات وتغيير اللون والنص\n• قوالب ملصقات تحفظها وتعيد استعمالها",
+  "fr": "• Stickers animés pour peintres et placo dans le montage\n• Votre logo en sticker, formes et animations\n• Déplacer, agrandir, tourner, couleur et texte\n• Modèles de stickers réutilisables",
+  "en": "• Animated stickers for painters and drywall in the video editor\n• Your logo as a sticker with many looks\n• Move, scale, rotate, recolour and edit text\n• Reusable sticker templates"
  }
 }
