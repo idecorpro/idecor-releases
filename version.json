@@ -1,12 +1,12 @@
 {
- "build": 189,
- "version": "1.1",
+ "build": 190,
+ "version": "1.1.1",
  "date": "2026-12-08",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.1/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.1.1/iDecor_PRO.apk",
  "size": "12 MB",
  "notes": {
-  "ar": "• المونتاج: الصور ثابتة مع انتقالات، و«تكبير خفيف» اختياري\n• 5 بطاقات نهاية جديدة مع شريط شعار ورقم بنفس الألوان\n• أضف تسجيلاً صوتياً من هاتفك فوق الموسيقى\n• حاسبة الدهان والجبس: ملف PDF مرتّب باسمك\n• PDF المشروع: مع الصور أو بدون صور\n• سبّورة الملاحظات: أدوات غرفة وجدار ونص وألوان",
-  "fr": "• Montage : photos fixes avec transitions, zoom lent en option\n• 5 nouvelles cartes de fin avec bandeau logo et numéro assorti\n• Ajoutez un enregistrement de votre téléphone par-dessus la musique\n• Calculs peinture et placo : PDF soigné à votre nom\n• PDF du projet : avec ou sans photos\n• Tableau de notes : outils pièce, mur, texte et couleurs",
-  "en": "• Video editor: still photos with transitions, slow zoom optional\n• 5 new end cards with matching logo and number strips\n• Add a voice recording from your phone on top of the music\n• Paint and drywall calculators: a tidy PDF with your name\n• Project PDF: with or without photos\n• Notes board: room, wall, text tools and colours"
+  "ar": "• «سبّورة جديدة» عادت في صفحة الملاحظات\n• السبّورة: أداة تحريك وتكبير بإصبعين\n• PDF الحاسبة: اختر الزبون فيظهر اسمه ورقمه\n• بطاقات النهاية الجديدة: تصميم أنظف وحركات دخول",
+  "fr": "• « Nouveau tableau » est de retour dans les notes\n• Tableau : outil Déplacer et zoom à deux doigts\n• PDF des calculs : nom et numéro du client\n• Nouvelles cartes de fin : design épuré et animations",
+  "en": "• «New board» is back on the notes page\n• Board: Move tool and two-finger zoom\n• Calculator PDF: client name and number\n• New end cards: cleaner design and entrance moves"
  }
 }
