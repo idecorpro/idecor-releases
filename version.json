@@ -1,12 +1,12 @@
 {
- "build": 192,
- "version": "1.3",
+ "build": 193,
+ "version": "1.3.1",
  "date": "2026-12-08",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.3/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.3.1/iDecor_PRO.apk",
  "size": "12 MB",
  "notes": {
-  "ar": "• ملصقات متحركة في المونتاج للدهانين والجبس\n• شعارك كملصق بأشكال وحركات كثيرة\n• تحريك وتكبير وتدوير الملصقات وتغيير اللون والنص\n• قوالب ملصقات تحفظها وتعيد استعمالها",
-  "fr": "• Stickers animés pour peintres et placo dans le montage\n• Votre logo en sticker, formes et animations\n• Déplacer, agrandir, tourner, couleur et texte\n• Modèles de stickers réutilisables",
-  "en": "• Animated stickers for painters and drywall in the video editor\n• Your logo as a sticker with many looks\n• Move, scale, rotate, recolour and edit text\n• Reusable sticker templates"
+  "ar": "• مشاهدة المونتاج بملء الشاشة\n• المونتاج: التشغيل/الإيقاف وإيقاف التسجيل فوريان\n• التمرير فوق كل الطبقات والخط الأبيض يتبع طرف العنصر\n• قص وتكبير الصورة داخل الطبقة\n• العناصر تبقى داخل الشاشة مع المنطقة الآمنة للريلز\n• سرعة السكربت فوق زر التسجيل، والخطوط مضمّنة",
+  "fr": "• Aperçu du montage en plein écran\n• Montage : lecture/pause et arrêt immédiats\n• Défilement sur tous les calques, la ligne suit le bord\n• Recadrer et zoomer l’image d’un calque\n• Éléments gardés dans l’écran, zone sûre Reels\n• Vitesse du script au-dessus de l’enregistrement, polices incluses",
+  "en": "• Full-screen preview of the edit\n• Video editor: instant play/pause and stop recording\n• Swipe over every layer; the line follows the stretched edge\n• Crop and zoom the picture inside a layer\n• Elements stay on screen with the Reel safe zone\n• Script speed above the record button; fonts included"
  }
 }
