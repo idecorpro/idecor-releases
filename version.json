@@ -1,12 +1,12 @@
 {
- "build": 199,
- "version": "1.6.1",
+ "build": 200,
+ "version": "1.6.2",
  "date": "2026-12-09",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.1/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.2/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• المونتاج أخف وأسرع استجابة مع عدة فيديوهات وملصقات\n• معاينة بطاقة النهاية بشكل الفيديو نفسه",
-  "fr": "• Montage plus léger et plus réactif\n• Aperçu de la carte de fin au format de la vidéo",
-  "en": "• Lighter, faster editor with many videos and stickers\n• End card preview in the video shape"
+  "ar": "• زر حجم الشعار والرقم يعمل\n• حجم الشعار في الفيديو الأفقي صار مناسباً\n• «خبرة 10 سنوات» بالصيغة الصحيحة",
+  "fr": "• Le curseur de taille du bandeau fonctionne\n• Bandeau mieux dimensionné en paysage\n• Accord des années corrigé en arabe",
+  "en": "• Logo strip size slider works\n• Better strip size in landscape\n• Arabic year wording fixed"
  }
 }
