@@ -1,12 +1,12 @@
 {
- "build": 195,
- "version": "1.4",
+ "build": 196,
+ "version": "1.5",
  "date": "2026-12-09",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.4/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.5/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• 20 موسيقى جديدة للدهان والجبس في 5 أقسام\n• 11 خطاً عربياً جديداً\n• حركة دخول وخروج للصور فوق الفيديو\n• الشعار في زاوية الفيديو الأفقي\n• رسالة «تم الحفظ» بعد كل حفظ",
-  "fr": "• 20 nouvelles musiques en 5 packs\n• 11 nouvelles polices arabes\n• Entrée et sortie animées des images\n• Logo dans un coin en paysage\n• Message « enregistré » après chaque sauvegarde",
-  "en": "• 20 new tracks in 5 packs\n• 11 new Arabic fonts\n• Entrance and exit moves for pictures\n• Logo in a corner for landscape\n• «Saved» message after every save"
+  "ar": "• 7 انتقالات دهان جديدة بين اللقطات\n• «دهانات منوّعة» بين كل لقطة وأخرى\n• رسالة «تم الحفظ» تظهر فوق المخطط والملاحظات\n• زر الحذف يصير أحمر عند الضغطة الأولى\n• عكس اتجاه الملصق والكتابة تبقى مقروءة",
+  "fr": "• 7 transitions peinture entre les plans\n• « Peintures variées » à chaque plan\n• Message « enregistré » visible sur le plan et les notes\n• Bouton supprimer rouge au premier appui\n• Autocollant retourné, texte lisible",
+  "en": "• 7 paint transitions between shots\n• «Mixed paint» between every shot\n• «Saved» message shows over the plan and notes\n• Delete button turns red on the first tap\n• Flip a sticker, its text stays readable"
  }
 }
