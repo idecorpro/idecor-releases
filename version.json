@@ -1,12 +1,12 @@
 {
- "build": 194,
- "version": "1.3.2",
+ "build": 195,
+ "version": "1.4",
  "date": "2026-12-09",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.3.2/iDecor_PRO.apk",
- "size": "12 MB",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.4/iDecor_PRO.apk",
+ "size": "13 MB",
  "notes": {
-  "ar": "• خطوط النص في المونتاج تتغير فعلاً\n• الملصق يظهر ويتحرك فور اختياره\n• التشغيل من مكان الخط الأبيض والموسيقى من أول ضغطة\n• فيديو الأستوديو يسجل صوتك\n• «آخر إضافات» لإعادة استعمال نصوص وملصقات آخر فيديو",
-  "fr": "• Les polices du texte changent vraiment\n• Le sticker apparaît et bouge dès le choix\n• Lecture depuis la ligne blanche, musique dès le début\n• La vidéo du studio enregistre votre voix\n• « Derniers ajouts » pour réutiliser textes et stickers",
-  "en": "• Text fonts in the editor really change\n• Stickers show and move as soon as picked\n• Play from the white line, music from the first tap\n• Studio videos record your voice\n• «Last additions» reuses the last video's texts and stickers"
+  "ar": "• 20 موسيقى جديدة للدهان والجبس في 5 أقسام\n• 11 خطاً عربياً جديداً\n• حركة دخول وخروج للصور فوق الفيديو\n• الشعار في زاوية الفيديو الأفقي\n• رسالة «تم الحفظ» بعد كل حفظ",
+  "fr": "• 20 nouvelles musiques en 5 packs\n• 11 nouvelles polices arabes\n• Entrée et sortie animées des images\n• Logo dans un coin en paysage\n• Message « enregistré » après chaque sauvegarde",
+  "en": "• 20 new tracks in 5 packs\n• 11 new Arabic fonts\n• Entrance and exit moves for pictures\n• Logo in a corner for landscape\n• «Saved» message after every save"
  }
 }
