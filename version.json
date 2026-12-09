@@ -1,12 +1,12 @@
 {
- "build": 198,
- "version": "1.6",
+ "build": 199,
+ "version": "1.6.1",
  "date": "2026-12-09",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.1/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• 8 قوالب جاهزة للمونتاج\n• قصّ اللقطات على إيقاع الموسيقى\n• غلاف بعنوان في أول الفيديو\n• تصدير لتيك توك وريلز أو مقاطع 60 ثانية لحالة واتساب\n• إصلاح التجمد، بطاقات لكل أشكال الفيديو، صوت الكاميرا الحية",
-  "fr": "• 8 modèles de montage prêts\n• Couper sur le rythme de la musique\n• Couverture avec titre au début\n• Export TikTok/Reels ou parties de 60 s pour WhatsApp\n• Blocage corrigé, cartes pour tous formats, son de la caméra",
-  "en": "• 8 ready editing templates\n• Cut the shots on the music beat\n• Cover with a title at the start\n• Export for TikTok/Reels or 60-second WhatsApp status parts\n• Freeze fixed, cards for every shape, live camera sound"
+  "ar": "• المونتاج أخف وأسرع استجابة مع عدة فيديوهات وملصقات\n• معاينة بطاقة النهاية بشكل الفيديو نفسه",
+  "fr": "• Montage plus léger et plus réactif\n• Aperçu de la carte de fin au format de la vidéo",
+  "en": "• Lighter, faster editor with many videos and stickers\n• End card preview in the video shape"
  }
 }
