@@ -1,12 +1,12 @@
 {
- "build": 201,
+ "build": 202,
  "version": "1.6.3",
  "date": "2026-12-10",
  "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.3/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• زر «ترقية» قبل الاشتراك و«إدارة» بعده: المدة الباقية وعدد مرات اشتراكك\n• التجديد المبكر يُضاف بعد نهاية اشتراكك، فلا يضيع أي يوم\n• التحديثات تصل تلقائياً بسرعة\n• عين على ما فتحته ونقطة حمراء على الجديد في المشاريع والملاحظات\n• حجم كل لقطة في المونتاج وحدها، مع «طبّق على كل اللقطات»",
-  "fr": "• «Passer PRO» puis «Gérer» : jours restants et nombre d'abonnements\n• Le renouvellement anticipé s'ajoute à la fin de l'abonnement\n• Mises à jour automatiques plus rapides\n• Un œil sur ce qui est ouvert, un point rouge sur le nouveau\n• Taille de chaque plan séparément, avec «Appliquer à tous»",
+  "ar": "• زر «ترقية» قبل الاشتراك و«إدارة» بعده: المدة الباقية وعدد مرات اشتراكك\n• إذا جدّدت قبل انتهاء اشتراكك تُضاف المدة بعد نهايته\n• التحديثات تصل تلقائياً بسرعة\n• عين على ما فتحته ونقطة حمراء على الجديد في المشاريع والملاحظات\n• حجم كل لقطة في المونتاج وحدها، مع «طبّق على كل اللقطات»",
+  "fr": "• «Passer PRO» puis «Gérer» : jours restants et nombre d'abonnements\n• Un renouvellement anticipé s'ajoute après la fin\n• Mises à jour automatiques plus rapides\n• Un œil sur ce qui est ouvert, un point rouge sur le nouveau\n• Taille de chaque plan séparément, avec «Appliquer à tous»",
   "en": "• «Upgrade» before, «Manage» after: days left and times subscribed\n• An early renewal is added after your end date\n• Updates arrive automatically, faster\n• An eye on what you opened, a red dot on new items\n• Each shot keeps its own size, with «Apply to all»"
  }
 }
