@@ -1,12 +1,12 @@
 {
- "build": 211,
- "version": "1.6.7.004",
+ "build": 216,
+ "version": "1.6.7.009",
  "date": "2026-12-13",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.7.004/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.7.009/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• الحاسبة والمخطط: اكتب القياس بالمتر أو بالسنتيمتر\n• كل باب ونافذة بمقاسه الحقيقي وعدده، والخصم دقيق ويظهر في قائمة المشتريات\n• المخطط: مقاسات جاهزة للأبواب والنوافذ، وأرقام الغرف تطابق المجموع",
-  "fr": "• Calcul et plan : mesures en mètres ou en centimètres\n• Chaque porte et fenêtre à sa vraie taille, déduction exacte\n• Plan : tailles prêtes pour portes et fenêtres",
-  "en": "• Calculator and plan: measurements in metres or centimetres\n• Every door and window with its real size and count, exact deduction\n• Plan: ready door and window sizes"
+  "ar": "• الحاسبة والمخطط: القياس بالمتر أو بالسنتيمتر، وكل باب ونافذة بمقاسه الحقيقي\n• المونتاج: الثواني على الشريط الزمني، ومؤشر التشغيل أصفر\n• التعليق الصوتي: زر تسجيل جديد بالدقائق والثواني، ومسطرة لصوت التعليق والموسيقى\n• شكل أوضح لكل أقسام المونتاج، والموسيقى صارت مجلدات",
+  "fr": "• Calcul et plan : mètres ou centimètres, portes et fenêtres à leur vraie taille\n• Montage : secondes sur la timeline, curseur jaune\n• Voix off : nouveau bouton d'enregistrement, règle de volume\n• Sections plus claires, musique rangée en dossiers",
+  "en": "• Calculator and plan: metres or centimetres, real door and window sizes\n• Video editor: seconds on the timeline, yellow playhead\n• Voice-over: new record button, volume rulers\n• Clearer editor sections, music in folders"
  }
 }
