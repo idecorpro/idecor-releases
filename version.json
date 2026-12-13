@@ -1,12 +1,12 @@
 {
- "build": 216,
- "version": "1.6.7.009",
- "date": "2026-12-13",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.7.009/iDecor_PRO.apk",
+ "build": 220,
+ "version": "1.6.7.013",
+ "date": "2026-12-14",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.7.013/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• الحاسبة والمخطط: القياس بالمتر أو بالسنتيمتر، وكل باب ونافذة بمقاسه الحقيقي\n• المونتاج: الثواني على الشريط الزمني، ومؤشر التشغيل أصفر\n• التعليق الصوتي: زر تسجيل جديد بالدقائق والثواني، ومسطرة لصوت التعليق والموسيقى\n• شكل أوضح لكل أقسام المونتاج، والموسيقى صارت مجلدات",
-  "fr": "• Calcul et plan : mètres ou centimètres, portes et fenêtres à leur vraie taille\n• Montage : secondes sur la timeline, curseur jaune\n• Voix off : nouveau bouton d'enregistrement, règle de volume\n• Sections plus claires, musique rangée en dossiers",
-  "en": "• Calculator and plan: metres or centimetres, real door and window sizes\n• Video editor: seconds on the timeline, yellow playhead\n• Voice-over: new record button, volume rulers\n• Clearer editor sections, music in folders"
+  "ar": "• ملفي: زر «إزالة خلفية الشعار»، فيظهر شعارك نظيفاً في البطاقات والـPDF والفيديو\n• اشتراك سنة كاملة بـ8000 دج: تدفع 8 أشهر وتعمل 12\n• حاسبة الجبس: كل باب ونافذة بمقاسه وعدده، والخصم دقيق\n• الـPDF وقائمة المشتريات: الأبواب والنوافذ بمقاساتها\n• الموسيقى: المجلدات الأكثر استعمالاً في الأعلى، وأزرار ظهور واختفاء أوضح\n• التلوين المباشر أخف على الهاتف أثناء العرض والتسجيل",
+  "fr": "• Mon profil : « Retirer le fond du logo », un logo net sur les cartes, PDF et vidéos\n• Abonnement annuel 8000 DA : 8 mois payés, 12 mois d'usage\n• Calcul plâtre : chaque porte et fenêtre à sa taille\n• PDF et liste : portes et fenêtres avec leurs tailles\n• Musique : dossiers les plus utilisés en premier, fondus plus clairs\n• Couleur en direct plus légère pendant l'affichage et l'enregistrement",
+  "en": "• My profile: remove the logo background for a clean logo everywhere\n• Yearly plan 8000 DA: pay 8 months, work 12\n• Plaster calculator: every door and window with its size\n• PDF and shopping list: door and window sizes\n• Music: most used folders first, clearer fade buttons\n• Live colouring is lighter on the phone while showing and recording"
  }
 }
