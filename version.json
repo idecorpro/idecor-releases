@@ -1,12 +1,12 @@
 {
- "build": 206,
- "version": "1.6.5",
- "date": "2026-12-10",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.5/iDecor_PRO.apk",
+ "build": 207,
+ "version": "1.6.6",
+ "date": "2026-12-13",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.6/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• مشاريع المونتاج: آخر 5 مشاريع تُحفظ تلقائياً وتفتحها من «المشاريع»\n• الصور والتعليق الصوتي والموسيقى تُحفظ مع المشروع\n• الفيديوهات تختارها من جديد، والنصوص والملصقات تبقى في مكانها\n• زر «احفظ كمشروع»",
-  "fr": "• Projets de montage : les 5 derniers gardés, à rouvrir depuis «Projets»\n• Photos, voix et musique gardées avec le projet\n• Les vidéos sont rechoisies, textes et autocollants restent en place\n• Bouton «Enregistrer en projet»",
-  "en": "• Montage projects: the last 5 are kept, open them from «Projects»\n• Photos, voice-over and music are kept with the project\n• Videos are picked again; texts and stickers stay in place\n• «Save as project» button"
+  "ar": "• حاسبة الجبس: مسافة 40 سم بين الفورور، واختيار طول قضيب F530 (3 م أو 4 م أو طول آخر)\n• المساحة نفسها في القياس والحاسبة والـPDF، والمعادلة تُقرأ من اليسار لليمين\n• الجدار بلونين: خط القسمة ناعم، وطرفه يلتصق بزاوية الجدار",
+  "fr": "• Calcul plâtre : entraxe 40 cm et longueur de fourrure F530 (3 m, 4 m ou autre)\n• Même surface partout (mesure, calcul, PDF) ; formules de gauche à droite\n• Mur bicolore : ligne de partage lisse qui s'aimante au coin du mur",
+  "en": "• Plaster calculator: 40 cm stud spacing and F530 rail length (3 m, 4 m or custom)\n• The same area in measure, calculator and PDF; formulas read left to right\n• Two-tone wall: smooth split line that snaps to the wall corner"
  }
 }
