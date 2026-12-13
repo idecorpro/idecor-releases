@@ -1,12 +1,12 @@
 {
- "build": 207,
- "version": "1.6.6",
+ "build": 210,
+ "version": "1.6.7.003",
  "date": "2026-12-13",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.6/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.7.003/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• حاسبة الجبس: مسافة 40 سم بين الفورور، واختيار طول قضيب F530 (3 م أو 4 م أو طول آخر)\n• المساحة نفسها في القياس والحاسبة والـPDF، والمعادلة تُقرأ من اليسار لليمين\n• الجدار بلونين: خط القسمة ناعم، وطرفه يلتصق بزاوية الجدار",
-  "fr": "• Calcul plâtre : entraxe 40 cm et longueur de fourrure F530 (3 m, 4 m ou autre)\n• Même surface partout (mesure, calcul, PDF) ; formules de gauche à droite\n• Mur bicolore : ligne de partage lisse qui s'aimante au coin du mur",
-  "en": "• Plaster calculator: 40 cm stud spacing and F530 rail length (3 m, 4 m or custom)\n• The same area in measure, calculator and PDF; formulas read left to right\n• Two-tone wall: smooth split line that snaps to the wall corner"
+  "ar": "• حاسبة الدهان: «لاندوي فينيسيون» Teraco، مع الوزن الإجمالي والكمية المطلوبة\n• حاسبة الجبس: 50 سم في تغليف الجدار، وتنبيه إذا كان طول الفورور خارج 1–6 م\n• بطاقة نهاية «مروحة الألوان»، و«شريط المتر» و«مروحة الألوان» في «الشعار والرقم»\n• «شعارك»: خيار «بدون خلفية مع الاسم»\n• فيديو «تلوين مباشر» الطويل يُحفظ في الهاتف\n• زر «أرسل تقرير خطأ» في الإعدادات",
+  "fr": "• Calcul peinture : enduit de finition Teraco, poids total et quantité nécessaire\n• Calcul plâtre : 50 cm en doublage, alerte si la fourrure n'est pas entre 1 et 6 m\n• Carte de fin «Nuancier», badges «Mètre ruban» et «Nuancier»\n• «Votre logo» : sans fond + nom\n• Les longues vidéos «Peinture en direct» s'enregistrent\n• «Envoyer un rapport d'erreur» dans les réglages",
+  "en": "• Paint calculator: Teraco finishing filler, total weight and quantity needed\n• Plaster calculator: 50 cm on wall lining, warning when the rail is not 1 to 6 m\n• «Colour fan» end card, «Tape measure» and «Colour fan» badges\n• «Your logo»: no background + name\n• Long «Live painting» videos now save\n• «Send an error report» in settings"
  }
 }
