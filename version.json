@@ -1,12 +1,12 @@
 {
- "build": 220,
- "version": "1.6.7.013",
+ "build": 226,
+ "version": "1.6.7.019",
  "date": "2026-12-14",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.7.013/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.7.019/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• ملفي: زر «إزالة خلفية الشعار»، فيظهر شعارك نظيفاً في البطاقات والـPDF والفيديو\n• اشتراك سنة كاملة بـ8000 دج: تدفع 8 أشهر وتعمل 12\n• حاسبة الجبس: كل باب ونافذة بمقاسه وعدده، والخصم دقيق\n• الـPDF وقائمة المشتريات: الأبواب والنوافذ بمقاساتها\n• الموسيقى: المجلدات الأكثر استعمالاً في الأعلى، وأزرار ظهور واختفاء أوضح\n• التلوين المباشر أخف على الهاتف أثناء العرض والتسجيل",
-  "fr": "• Mon profil : « Retirer le fond du logo », un logo net sur les cartes, PDF et vidéos\n• Abonnement annuel 8000 DA : 8 mois payés, 12 mois d'usage\n• Calcul plâtre : chaque porte et fenêtre à sa taille\n• PDF et liste : portes et fenêtres avec leurs tailles\n• Musique : dossiers les plus utilisés en premier, fondus plus clairs\n• Couleur en direct plus légère pendant l'affichage et l'enregistrement",
-  "en": "• My profile: remove the logo background for a clean logo everywhere\n• Yearly plan 8000 DA: pay 8 months, work 12\n• Plaster calculator: every door and window with its size\n• PDF and shopping list: door and window sizes\n• Music: most used folders first, clearer fade buttons\n• Live colouring is lighter on the phone while showing and recording"
+  "ar": "• تسعير الجبس: «+ سبوتات» بالعدد بجانب الكيسون وLED\n• المشاريع: قسمان «الدهان» و«الجبس»، مشروع منفصل لكل حرفة\n• حاسبة الجبس: «التسعير وعرض السعر» بالمتر المربع، بالمتر الطولي، وجزافي، مع Devis PDF\n• الحاسبة ← «حفظ للزبون» يضيف القياس لمشروعه، ويبقى في الملاحظات\n• المشاريع: زر «زبون جديد» يفتح مشروعاً فارغاً باسمه مباشرة\n• الأستوديو: «مشروع + PDF» يسألك زبون جديد أو زبون موجود\n• التلوين المباشر: أُلغي تسجيل الفيديو، ولفيديو أجمل استعمل Reel قبل/بعد\n• ملفي: زر «إزالة خلفية الشعار»\n• اشتراك سنة كاملة بـ8000 دج",
+  "fr": "• Projets : onglets « Peinture » et « Placo », un projet par métier\n• Calcul placo : « Chiffrage et devis » au m², au ml et au forfait, devis PDF\n• Calcul « Enregistrer pour un client » ajoute la mesure à son projet et aux notes\n• Projets : « Nouveau client » ouvre un projet vide directement\n• Studio : « Projet + PDF » demande nouveau ou client existant\n• Couleur en direct : enregistrement vidéo retiré, utilisez le Reel avant/après\n• Mon profil : « Retirer le fond du logo »\n• Abonnement annuel 8000 DA",
+  "en": "• Projects: «Paint» and «Plaster» tabs, one project per trade\n• Plaster calculator: «Pricing and quote» per m², per ml and lump sum, Devis PDF\n• Calculator «Save for a client» adds the measure to their project and notes\n• Projects: «New client» opens an empty project right away\n• Studio: «Project + PDF» asks new or existing client\n• Live colouring: video recording removed, use the before/after Reel\n• My profile: remove the logo background\n• Yearly plan 8000 DA"
  }
 }
