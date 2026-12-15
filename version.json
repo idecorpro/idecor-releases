@@ -1,12 +1,12 @@
 {
- "build": 241,
- "version": "1.6.7.031",
+ "build": 242,
+ "version": "1.6.7.032",
  "date": "2026-12-15",
- "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.7.031/iDecor_PRO.apk",
+ "url": "https://github.com/idecorpro/idecor-releases/releases/download/v1.6.7.032/iDecor_PRO.apk",
  "size": "13 MB",
  "notes": {
-  "ar": "• نافذة «ما الجديد» صارت بحجم عادي، والقائمة الطويلة تنزل وتصعد بداخلها",
-  "fr": "• La fenêtre « Nouveautés » garde une taille normale ; une longue liste défile à l'intérieur",
-  "en": "• The «What's new» window keeps a normal size; a long list scrolls inside it"
+  "ar": "• جدار الديكور: الكتابة في الخانات صارت سلسة، الصفحة ما تقفزش ولوحة المفاتيح ما تختفيش",
+  "fr": "• Mur déco : la saisie est fluide, la page ne saute plus et le clavier reste",
+  "en": "• Decorative wall: typing in the fields is smooth, the page no longer jumps and the keyboard stays"
  }
 }
